@@ -1,0 +1,20 @@
+*{
+    margin: 10;
+    padding: 10;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(170, 170, 233);
+    color: white;
+    font: normal 18pt Arial;
+}
+
+h1{
+    border: 5px solid black;
+    width: 400px;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    gap: 100p0x;
+    align-items: 100px;
+}
