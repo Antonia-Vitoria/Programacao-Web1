@@ -1,0 +1,27 @@
+*{
+    margin:5px;
+    padding: 2px;
+    box-sizing: border-box;
+}
+h2{
+    font: normal 35pt Arial;
+    display: flex;
+    justify-content: center;
+}
+
+label{
+    font: normal 40pt Arial;
+    display: flex;
+    justify-content: center;
+}
+
+input{
+    border: 4px black solid;
+    width: 200px;
+    height: 200px;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-left: 900px;
+    margin-top: 30px;
+}
