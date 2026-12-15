@@ -5,19 +5,32 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/style.css">
-    <title>Document</title>
+    <title>Lista de Tarefas</title>
 </head>
 
 <body>
-    <h1>Criando lista de tarefas sozinha?</h1>
+    <header>
+        <h1>Criando lista de tarefas sozinha?</h1>
+    </header>
 
-    <input type="text" id="tarefaUsuario" placeholder="Digite..."> <!--- placeholder deixa escrito de fundo --->
+    <main>
+        <div>
+            <div id="div">
+                <input type="text" id="tarefaUsuario" placeholder="Digite...">
+                <!--- placeholder deixa escrito de fundo --->
 
-    <button id="botao" onclick="adicionar()" onmouseenter="entrar()" onmouseout="sair()">Adicionar</button>
+                <button id="botao" onclick="adicionar()" onmouseenter="entrar()" onmouseout="sair()">Adicionar</button>
+                <!-- <input type="radio" value="Python" id="p1a" name="sla">
+        <label for="p1a">Python</label> É assim que se cria um botão que o usuario vai apertar. o input é o botão e o label é oq esta escrito -->
+            </div>
+            <div id="divOl">
+                <ol id="lista"></ol>
+            </div>
+        </div>
+        <script src="app.js"></script>
+    </main>
 
-    <ol id="lista"></ol>
 
-    <script src="app.js"></script>
 </body>
 
 </html>

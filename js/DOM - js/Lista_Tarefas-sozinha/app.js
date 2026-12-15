@@ -42,4 +42,8 @@ function sair() {
     a.style.background = 'white'
 }
 
-
+tarefaUsuario.addEventListener('keydown', function(event){
+    if(event.key === 'Enter') {
+        adicionar()
+    }
+})
